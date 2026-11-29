@@ -91,12 +91,14 @@ Customer is the centre of the whole system. Everything traces back to Customer -
 ----
 
 
-## 📬 References
 
-🔗[DAX function reference](https://learn.microsoft.com/dax/)
+## 📖 References
 
-📘[Nova Retail Group — Sales Analytics by Clarence Mantiya](https://github.com/Clarence-Mantiya/test-project2/blob/main/README.md?plain=1) for Github layout
+Resources and references used while building this project:
 
+- Kimball, Ralph. *The Data Warehouse Toolkit, 3rd Edition*. Wiley, 2013. (Star schema design and dimensional modelling.)
+
+The Sizwe Coffee dataset is fictional. All customer, sales, and store data was synthetically generated for this project. No real personal data is included.
 
 ---
 
