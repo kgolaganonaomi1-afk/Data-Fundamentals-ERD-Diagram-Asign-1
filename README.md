@@ -100,7 +100,16 @@ Customer is the centre of the whole system. Everything traces back to Customer -
 
 ---
 
-## ⭐ Let's Connect
+## 👤 About me
 
+I'm a data analyst building portfolio projects in SQL, Power BI and Python.
+
+- 🌐 Portfolio: https://github.com/kgolaganonaomi1-afk
 - 💼 LinkedIn: https://www.linkedin.com/in/kgolagano-naomi-selebano/
-- 📧 Email: kgolaganonaomi1@gmail.com
+- 📧 Email: kgolaganonaomi1gmail.com
+
+If you found this project useful, give it a ⭐ on GitHub.
+
+---
+
+*Built as part of the Witle Academy Data Analytics Programme.*
