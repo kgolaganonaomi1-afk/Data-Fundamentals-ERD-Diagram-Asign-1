@@ -5,13 +5,14 @@ ERD Diagram of Witle Online Retail System - Understanding the relationships and 
 
 ![image alt](https://github.com/kgolaganonaomi1-afk/Data-Fundamentals-ERD-Diagram-Asign-1/blob/main/ERD%20Diagram.png?raw=true)
 
-# CONTENTS
-###### 1 What is Cardinality?
-###### 2 Entities & Attributes at a Glance
-###### 3 What Did I Learn?
-###### 4 What Tools Did I Use?
-###### 5 Conclusions
-###### 6 Insights 
+## 📌 Table of contents
+
+- [1 What is Cardinality?](#1-What-is-Cardinality?)
+- [2 Entities & Attributes at a Glance](#2-Entities-&-Attributes-at-a-Glance)
+- [3 What did I learn](#3-What-Did-I-Learn?)
+- [4 What Tools Did I Use?](#4-What-Tools-Did-I-Use?)
+- [5 Conclusions](#5-Conc.usions)
+- [6 Insights](#6-Insights)
 
 # 1 WHAT IS CARDINALITY?
 Cardinality answers: How many of this can relate to how many of that? It is the numbers on the line between two tables. We read it from left to right, then right to left.1.1 One-to-One (1:1).
